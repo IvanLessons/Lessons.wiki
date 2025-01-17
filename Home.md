@@ -7,7 +7,7 @@
 - [Теория📖](./Теория) - материалы для решения задач, сюда можно подсматривать
 
 # Полезные ссылки
-[CodeCombat⚔️](./https://codecombat.com/play) - игра для изучения языка Python
+[CodeCombat⚔️](https://codecombat.com/play) - игра для изучения языка Python
 
 
 
