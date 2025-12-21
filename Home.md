@@ -6,6 +6,8 @@
 - [Вспоминаем Python 2 🐍](./Вспоминаем-Python-2) - Задачи на повторение всех тем, часть вторая
 - [Вспоминаем Python циклы 🐍](./Вспоминаем-Python-циклы-🐍) - Задачи на повторение циклов
 
+- [Небольшой тест на словари](https://docs.google.com/forms/d/e/1FAIpQLSf2Q_pvWll3Wuixd0o3LpliUU2oDrPNEr5FlWgLZmCm8z10ew/viewform?usp=dialog)
+
 # Полезные ссылки
 [CodeCombat⚔️](https://codecombat.com/play) - игра для изучения языка Python
 
